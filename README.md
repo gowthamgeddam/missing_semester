@@ -6,7 +6,7 @@ My notes while following the course "The Missing Semester of Your CS Education" 
 
 Refer to https://missing.csail.mit.edu/license/
 
-> ![TIP]  
+> [!TIP]  
 > This purpose of this course is to teach something that most CS programs or courses fail to do - how to use powerful tools and take full advantage of them. Powerful tools such as version control, text editors, using the terminal etc.
 
 ## Lectures
