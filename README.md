@@ -21,7 +21,7 @@ Refer to https://missing.csail.mit.edu/license/
 
 https://missing.csail.mit.edu/2020/
 
-+ 1. [Course Overview + The Shell](./01_overview_and_the_shell.md)  
+1. [Course Overview + The Shell](./01_overview_and_the_shell.md)  
 + [ ] 2. Shell Tools and Scripting  
 + [ ] 3. Editors (Vim)  
 + [ ] 4. Data Wrangling  
